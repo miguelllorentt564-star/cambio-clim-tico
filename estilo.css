@@ -1,0 +1,169 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#dff5df; /* Verde pastel */
+    color:#333;
+}
+
+header{
+    background:#6abf69;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    margin-bottom:10px;
+    font-size:38px;
+}
+
+.contenedor{
+    width:85%;
+    margin:30px auto;
+}
+
+.caja{
+    background:white;
+    padding:25px;
+    margin-bottom:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+h2{
+    text-align:center;
+    color:#2e7d32;
+    margin-bottom:20px;
+}
+
+p{
+    text-align:justify;
+    font-size:18px;
+    line-height:1.7;
+}
+
+.principal{
+    width:320px;
+    height:320px;
+    object-fit:cover;
+    display:block;
+    margin:20px auto;
+    border-radius:15px;
+    border:4px solid #6abf69;
+}
+
+.datos{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+    text-align:center;
+}
+
+.datos div{
+    width:180px;
+    padding:15px;
+    background:#eef9ee;
+    border-radius:10px;
+}
+
+.datos i{
+    font-size:40px;
+    color:#43a047;
+    margin-bottom:10px;
+}
+
+ol{
+    width:70%;
+    margin:auto;
+    font-size:18px;
+    line-height:2;
+}
+
+table{
+    width:100%;
+    text-align:center;
+    border-collapse:collapse;
+}
+
+th{
+    background:#81c784;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:20px;
+}
+
+.redonda{
+    width:170px;
+    height:170px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #81c784;
+    transition:.4s;
+}
+
+.redonda:hover{
+    transform:scale(1.08);
+}
+
+.boton{
+    display:inline-block;
+    margin-top:15px;
+    padding:15px 30px;
+    background:#43a047;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+.boton:hover{
+    background:#2e7d32;
+    transform:scale(1.05);
+}
+
+.boton:active{
+    transform:scale(.95);
+}
+
+footer{
+    width:85%;
+    margin:30px auto;
+    text-align:center;
+}
+
+footer ul{
+    list-style:none;
+    line-height:2;
+}
+
+@media(max-width:768px){
+
+.principal{
+    width:220px;
+    height:220px;
+}
+
+.datos{
+    flex-direction:column;
+    align-items:center;
+}
+
+.redonda{
+    width:120px;
+    height:120px;
+}
+
+ol{
+    width:95%;
+}
+}
